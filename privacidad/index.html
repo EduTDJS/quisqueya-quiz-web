@@ -12,7 +12,7 @@
 <main>
 <p class="idioma"><a href="../privacy/" hreflang="en" lang="en">English</a></p>
 <h1>Política de privacidad de Quisqueya Quiz</h1>
-<p class="fecha">Vigente desde el 16 de diciembre de 2026. Última actualización: 16 de diciembre de 2026.</p>
+<p class="fecha">Vigente desde el 16 de diciembre de 2026. Última actualización: 17 de diciembre de 2026.</p>
 
 <p>Quisqueya Quiz (la "app") es un juego de preguntas sobre la República Dominicana para Android e iOS. Esta política explica qué información usa la app, dónde se guarda, con quién se comparte y qué puedes hacer con ella.</p>
 
@@ -20,9 +20,11 @@
 <h2>En pocas palabras</h2>
 <ul>
 <li>No tienes que crear una cuenta ni darnos tu nombre, correo o teléfono para jugar.</li>
-<li>Tu progreso se guarda solo en tu teléfono. Nosotros no tenemos servidores que lo reciban.</li>
+<li>Tu progreso se guarda en tu teléfono. Solo si juegas <strong>Duelos en línea</strong> se guardan en nuestro servidor (Google Firebase) tu apodo, tu traje de Cigüi, tus duelos y tu récord, y tu email si decides proteger tu récord con uno.</li>
+<li>La app manda <strong>estadísticas anónimas</strong> (cuánta gente juega, qué pantallas usa y qué errores pasan), sin tu nombre ni ningún identificador tuyo o de tu teléfono. Las puedes apagar en Perfil.</li>
 <li>Si la app muestra anuncios, Google AdMob recibe algunos datos técnicos del teléfono para mostrarlos. Lo explicamos abajo.</li>
 <li>Los pagos dentro de la app los procesa Google Play o la App Store. Nosotros nunca vemos tu tarjeta.</li>
+<li>Si juegas el <strong>Reto en video</strong>, la app usa la cámara y el micrófono solo mientras grabas. El video se queda en tu teléfono; no lo recibimos ni lo subimos a ningún lado.</li>
 </ul>
 </div>
 
@@ -45,6 +47,41 @@
 <h2>4. Compartir resultados</h2>
 <p>Cuando tocas "Compartir", la app abre el menú de compartir de tu teléfono (o WhatsApp) con un texto sobre tu resultado. Tú eliges si lo envías y a quién. La app no envía nada por su cuenta ni lee tus contactos.</p>
 
+<h2>Cámara y micrófono: Reto en video (opcional)</h2>
+<p>Si entras al "Reto en video" y tocas "Prender la cámara", la app te pide permiso para usar la cámara de alante y el micrófono. Los usa solo mientras dura el reto, para grabar tu cara y tu voz mientras contestas, junto con las preguntas en pantalla.</p>
+<ul>
+<li>El video se arma y se guarda dentro de tu teléfono. No se envía a nuestro servidor, a Firebase ni a ningún otro servicio, y nosotros no podemos verlo.</li>
+<li>No analizamos tu cara ni tu voz, y no usamos reconocimiento facial.</li>
+<li>El video solo sale del teléfono si tú tocas "Compartir el video" y eliges una app (por ejemplo TikTok, Instagram o WhatsApp). Desde ese momento se rige por las reglas de la app que elijas.</li>
+<li>La app guarda una copia temporal en la memoria caché del teléfono para poder compartirla; el sistema la borra con el tiempo y se borra al desinstalar la app.</li>
+<li>Puedes negar o quitar el permiso cuando quieras en los ajustes del teléfono. El resto del juego funciona igual sin él.</li>
+</ul>
+
+<h2>Duelos en línea (opcional)</h2>
+<p>Si entras a "Duelos en línea" para jugar contra otras personas, la app crea una cuenta anónima en <strong>Google Firebase</strong> (Authentication y Cloud Firestore, servicios de Google LLC) y guarda allí:</p>
+<ul>
+<li>Un identificador anónimo de jugador generado por Firebase.</li>
+<li>Tu nombre de jugador (apodo) y el traje de Cigüi que tengas puesto. Los demás jugadores los ven en sus duelos y en la tabla de los mejores.</li>
+<li>Tus duelos: las preguntas, cuántos puntos sacaste en cada una, contra quién jugaste y cuándo.</li>
+<li>Tu récord: duelos ganados, perdidos y empatados.</li>
+<li>Si entras a un <strong>club de panas</strong>: el club al que perteneces, tus puntos de la semana en ese club y el título y el marco de temporada que tengas puestos. Los miembros de tu club los ven.</li>
+<li>Si mandas una <strong>pregunta de la comunidad</strong>: el texto de la pregunta y sus respuestas, tu apodo (sale junto a la pregunta en el juego) y la hora en que la mandaste. También guardamos tus votos y reportes sobre preguntas, sin mostrarlos a nadie.</li>
+<li>Si decides proteger tu récord, tu email y una clave (Firebase guarda la clave cifrada; nosotros no podemos verla). El email solo se usa para que entres en otro teléfono y para cambiar la clave si se te olvida.</li>
+<li>Si entras con <strong>Google, Facebook o Apple</strong>, Firebase recibe de esa red un identificador de tu cuenta y, si la red lo comparte, tu email y tu nombre. Solo lo usamos para que entres; no publicamos nada en tus redes ni leemos tus contactos o amigos. Con Apple puedes ocultar tu email. Al borrar tu cuenta también le pedimos a Apple que revoque el acceso.</li>
+<li>Los reportes que hagas sobre otro jugador (su apodo y el motivo).</li>
+</ul>
+<p>No usamos estos datos para publicidad ni los vendemos. Firebase los guarda cifrados en servidores de Google y puede registrar datos técnicos de la conexión (como la dirección IP) para dar el servicio y protegerlo; puedes leer cómo los trata en <a href="https://firebase.google.com/support/privacy?hl=es">firebase.google.com/support/privacy</a>. Puedes borrar tu cuenta y tus datos en línea cuando quieras desde Duelos en línea &gt; Tu cuenta &gt; "Borrar mi cuenta y mis datos en línea".</p>
+<p>Para que el juego sea respetuoso, la app no acepta apodos ofensivos y te deja reportar o bloquear a cualquier jugador.</p>
+
+<h2>Estadísticas anónimas y errores</h2>
+<p>Para saber si el juego gusta, dónde se aburre la gente y qué hay que arreglar, la app manda a nuestro servidor (Google Cloud Firestore, el mismo de los Duelos en línea) <strong>contadores sumados por día</strong>, por ejemplo: cuántas personas abrieron el juego hoy, cuántas eran nuevas, cuántas volvieron días después, cuántas preguntas se contestaron, qué pantallas se vieron y en qué pantalla estaba la gente cuando cerró la app. También manda los <strong>errores del juego</strong>: el mensaje del error, en qué parte del juego pasó, la versión de la app y si es Android, iPhone o web.</p>
+<ul>
+<li>No mandamos tu nombre, tu apodo, tu email, tus respuestas, tu ubicación ni ningún identificador tuyo o de tu teléfono. Cada número se suma con los de todo el mundo, así que nadie (ni nosotros) puede saber qué hizo una persona.</li>
+<li>Para no contar dos veces lo mismo, tu teléfono guarda la fecha en que empezaste a jugar y qué pasos del primer día ya contó. Eso no sale del teléfono.</li>
+<li>Firebase puede registrar datos técnicos de la conexión (como la dirección IP) para dar el servicio y protegerlo, pero no los guardamos junto a los contadores.</li>
+<li>Puedes apagarlo cuando quieras en Perfil &gt; Accesibilidad y privacidad &gt; "Mandar estadísticas anónimas". Al apagarlo se borra lo que no se había mandado y el juego sigue igual.</li>
+</ul>
+
 <h2>5. Anuncios</h2>
 <p>La app es gratis y puede mostrar anuncios, por ejemplo videos opcionales que te dan una recompensa dentro del juego. Los anuncios los muestra <strong>Google AdMob</strong>, un servicio de Google LLC. Para mostrar anuncios, medir su rendimiento y evitar fraudes, el SDK de AdMob recoge y envía a Google, de forma automática y cifrada:</p>
 <ul>
@@ -58,31 +95,32 @@
 <ul>
 <li><strong>Android:</strong> en Ajustes &gt; Google &gt; Anuncios (o Ajustes &gt; Privacidad &gt; Anuncios), puedes restablecer o eliminar tu ID de publicidad.</li>
 <li><strong>iPhone:</strong> la app te preguntará si permites el rastreo. Si dices que no, no se usa tu IDFA y los anuncios no se personalizan con él. Puedes cambiarlo en Ajustes &gt; Privacidad y seguridad &gt; Rastreo.</li>
-<li>Si vives en un país donde la ley lo exige (por ejemplo, en la Unión Europea o el Reino Unido), la app te pedirá tu consentimiento antes de mostrar anuncios personalizados.</li>
+<li>Si vives en un país donde la ley lo exige (por ejemplo, en la Unión Europea o el Reino Unido), la app te pedirá tu consentimiento antes de mostrar anuncios personalizados, y podrás cambiar tu decisión cuando quieras en Perfil &gt; Compras y anuncios &gt; Privacidad de los anuncios.</li>
+<li>Los videos nunca salen solos: solo se muestran cuando tú tocas un botón para ganarte un premio. Si no quieres anuncios, no toques esos botones o compra «Sin anuncios».</li>
 </ul>
 <p>Puedes leer cómo usa Google estos datos en <a href="https://policies.google.com/technologies/partner-sites?hl=es">policies.google.com/technologies/partner-sites</a> y su política de privacidad en <a href="https://policies.google.com/privacy?hl=es">policies.google.com/privacy</a>.</p>
 
 <h2>6. Compras dentro de la app</h2>
-<p>Si compras algo en la app, como quitar los anuncios, el pago lo procesa Google Play o la App Store de Apple con su propia política de privacidad. Nosotros solo recibimos la confirmación de que la compra se hizo, para activarla. Nunca recibimos tu número de tarjeta ni tus datos de pago.</p>
+<p>Si compras algo en la app, como quitar los anuncios, el pago lo procesa Google Play o la App Store de Apple con su propia política de privacidad. Nosotros solo recibimos la confirmación de que la compra se hizo, para activarla. Nunca recibimos tu número de tarjeta ni tus datos de pago. Lo que compraste se guarda en tu teléfono; si cambias de teléfono, usa «Restaurar compras» en el Colmado o en el Perfil.</p>
 
 <h2>7. Game Center (iPhone)</h2>
 <p>En iPhone, la app puede usar Game Center de Apple para mostrar rankings y logros. Si inicias sesión en Game Center, Apple comparte con la app tu alias de jugador y tu puntuación para mostrarlos en el ranking. Esto lo maneja Apple según su <a href="https://www.apple.com/legal/privacy/es/">política de privacidad</a>, y puedes desactivarlo en los ajustes de Game Center.</p>
 
 <h2>8. Lo que no hacemos</h2>
 <ul>
-<li>No pedimos acceso a tu ubicación exacta, cámara, micrófono, contactos ni fotos.</li>
+<li>No pedimos acceso a tu ubicación exacta, contactos ni fotos. La cámara y el micrófono solo se usan si juegas el Reto en video, como se explica arriba.</li>
 <li>No vendemos tu información.</li>
-<li>No usamos herramientas de analítica propias ni rastreamos lo que haces fuera de la app.</li>
+<li>No usamos herramientas de analítica de terceros (solo los contadores anónimos de arriba) ni rastreamos lo que haces fuera de la app.</li>
 </ul>
 
 <h2>9. Niños</h2>
 <p>La app está pensada para un público general y no está dirigida a niños menores de 13 años. No recogemos a sabiendas datos personales de menores de 13 años. Si eres padre, madre o tutor y crees que tu hijo nos envió información, escríbenos y la borraremos.</p>
 
 <h2>10. Cuánto tiempo se guardan los datos</h2>
-<p>Los datos de la sección 2 quedan en tu teléfono hasta que los borres o desinstales la app. Los datos que recibe Google por los anuncios se guardan según sus propias políticas. Si nos escribes por correo, guardamos el mensaje solo el tiempo necesario para responderte.</p>
+<p>Los datos de la sección 2 quedan en tu teléfono hasta que los borres o desinstales la app. Los datos de Duelos en línea se guardan mientras tengas la cuenta. Cuando la borras desde la app, se borran tu perfil y los duelos que nadie aceptó, y en los duelos ya jugados tu lado queda como "Jugador borrado", sin tu apodo ni tu identificador (solo quedan los puntos, para que tu rival conserve su resultado). También sales de tu club y se borran tus puntos del club. Las preguntas de la comunidad que todavía estaban en revisión se borran; las que ya estaban en votación o en el juego se quedan, firmadas como "Jugador borrado". Los datos que recibe Google por los anuncios se guardan según sus propias políticas. Si nos escribes por correo, guardamos el mensaje solo el tiempo necesario para responderte.</p>
 
 <h2>11. Tus derechos</h2>
-<p>De acuerdo con la Ley 172-13 sobre protección de datos personales de la República Dominicana y otras leyes que te apliquen, puedes pedir acceso, corrección o eliminación de tus datos personales. Como la app no tiene cuentas y tus datos de juego viven en tu teléfono, normalmente basta con borrar los datos de la app o desinstalarla. Para cualquier otra solicitud, escríbenos a <a href="mailto:eduardotdjs@gmail.com">eduardotdjs@gmail.com</a> y te responderemos en un plazo máximo de 30 días.</p>
+<p>De acuerdo con la Ley 172-13 sobre protección de datos personales de la República Dominicana y otras leyes que te apliquen, puedes pedir acceso, corrección o eliminación de tus datos personales. Tus datos de juego viven en tu teléfono, así que normalmente basta con borrar los datos de la app o desinstalarla. Si jugaste Duelos en línea, puedes borrar tu cuenta y esos datos desde la propia app (Duelos en línea &gt; Tu cuenta). Para cualquier otra solicitud, escríbenos a <a href="mailto:eduardotdjs@gmail.com">eduardotdjs@gmail.com</a> y te responderemos en un plazo máximo de 30 días.</p>
 
 <h2>12. Seguridad</h2>
 <p>Los datos que envía el SDK de anuncios viajan cifrados. Los datos guardados en tu teléfono están protegidos por la seguridad del propio sistema (Android o iOS).</p>
